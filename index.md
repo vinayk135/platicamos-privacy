@@ -67,4 +67,4 @@ updated and the date at the top will change.
 
 ## Contact
 
-Questions about this policy: open an issue at https://github.com/vinayk135/platicamos-privacy/issues
+Questions about this policy: vinay.p.vk50@gmail.com
